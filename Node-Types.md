@@ -2,7 +2,7 @@
 
 ##Composite Nodes
 
-![sequence composite node](https://github.com/BadBehavior/BadBehavior_T3D/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/sequence.png) Sequence
+![sequence composite node](https://github.com/BadBehavior/BadBehavior_T3D/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/sequence.png) Sequence
 
 ![priority selector composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/BadBehavior/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/prioritySelector.png) PrioritySelector
 
