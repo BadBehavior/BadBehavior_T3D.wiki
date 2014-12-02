@@ -1,1 +1,4 @@
-Welcome to the BadBehavior_T3D wiki!
+# BadBehavior
+## Behavior Tree System for Torque 3D
+
+[Node Types](Node Types)
