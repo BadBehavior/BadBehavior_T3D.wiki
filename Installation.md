@@ -34,3 +34,5 @@ to the file `My Projects/Your Project/buildFiles/config/projectCode.conf`
 3. Add the line  
 `exec('./BadBehavior/main.cs');`  
 to `My Projects/Your Project/game/scripts/server/scriptExec.cs`
+
+4. (optional) Copy `Templates/Full/game/levels/BehaviorTestbed.mis` into `My Projects/Your Project/game/levels/`
