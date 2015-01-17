@@ -4,9 +4,9 @@
 
 ![sequence composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/sequence.png) [Sequence](Sequence)
 
-![active selector composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/activeSelector.png) [ActiveSelector](ActiveSelector)
-
 ![selector composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/selector.png) [Selector](Selector)
+
+![active selector composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/activeSelector.png) [ActiveSelector](ActiveSelector)
 
 ![random selector composite node](https://github.com/BadBehavior/BadBehavior_T3D/blob/master/Templates/Full/game/tools/behaviorTreeEditor/images/classIcons/randomSelector.png) [RandomSelector](RandomSelector)
 
