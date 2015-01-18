@@ -8,6 +8,5 @@ Repeats the evaluation of child nodes, only returning a value when the terminati
 A value of 0 indicates no limit.  
 
 * terminationPolicy - The policy to use to determine if the loop should terminate before the numLoops criteria is met.  
-  * Can be one of ON_SUCCESS or ON_FAILURE  
-    * ON_SUCCESS - the loop will terminate early if its child succeeds
-    * ON_FAILURE - the loop will terminate early if its child fails  
+  * ON_SUCCESS - the loop will terminate early if its child succeeds
+  * ON_FAILURE - the loop will terminate early if its child fails  
