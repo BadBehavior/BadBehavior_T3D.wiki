@@ -10,5 +10,11 @@ Open the console (~) and enter the command
 `BadBot::spawn(Bob);`
 
 Bob will be spawned with weapons, but will not do anything very interesting. We can make him wander around by giving him a behavior tree. Enter the following into the console  
-`Bob.setBehavior(wanderTree);`
+`Bob.setBehavior(wanderTree);`  
 And bob will wander around in the level.
+
+Entering  
+`Bob.clearbehavior();`  
+into the console will make him stand around doing nothing again.
+
+
