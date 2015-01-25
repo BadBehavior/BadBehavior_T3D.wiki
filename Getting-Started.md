@@ -25,4 +25,7 @@ And Bob just stands there doing nothing, hmm. For this behavior tree to work, it
 And off he goes!  
 
 Bob isn't too smart, but he can do more than just walking around. Enter into the console  
-`Bob.setBehavior(botTree);`
+`Bob.setBehavior(botTree);`  
+And Bob has become a killing machine!
+
+
