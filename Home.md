@@ -3,6 +3,8 @@
 
 [Installation](Installation)
 
+[Quick Start](Quick Start)
+
 [Editor](Editor)
 
 [Node Types](Node Types)
