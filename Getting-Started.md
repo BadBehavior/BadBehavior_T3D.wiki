@@ -22,4 +22,7 @@ The Behavior Testbed mission contains a path which connects each of the orange p
 `Bob.setBehavior(patrolTree);`  
 And Bob just stands there doing nothing, hmm. For this behavior tree to work, it looks for a 'path' field on the bot. Currently Bob doesn't have a path set, so enter into the console  
 `Bob.path = PatrolPath;`  
-And off he goes!
+And off he goes!  
+
+Bob isn't too smart, but he can do more than just walking around. Enter into the console  
+`Bob.setBehavior(botTree);`
