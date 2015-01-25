@@ -5,3 +5,6 @@ The WaitForSignal leaf node waits until it receives a specific signal before ret
 
 **Parameters:**  
 * signalName - the name of the signal to wait for
+* timeoutMs - the maximum time in milliseconds to wait for the signal.
+  * A value of 0 indicates no timeout.
+  * If the signal is not received before the timeout, the node returns FAILURE.
