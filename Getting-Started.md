@@ -19,7 +19,7 @@ into the console will make him stand around doing nothing again.
 
 
 The Behavior Testbed mission contains a path which connects each of the orange platforms. We can make bob patrol along this path using an included behavior tree called patrolTree:  
-Bob.setBehavior(patrolTree);  
+`Bob.setBehavior(patrolTree);`  
 And Bob just stands there doing nothing, hmm. For this behavior tree to work, it looks for a 'path' field on the bot. Currently Bob doesn't have a path set, so enter into the console  
-Bob.path = PatrolPath;
+`Bob.path = PatrolPath;`  
 And off he goes!
