@@ -3,7 +3,7 @@
 
 [Installation](Installation)
 
-[Quick Start](Quick Start)
+[Getting Started](Getting Started)
 
 [Editor](Editor)
 
