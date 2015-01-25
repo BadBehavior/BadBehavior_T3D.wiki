@@ -6,4 +6,9 @@ This section assumes that you are using the BadBehavior repository, have created
 
 Fire up the engine, hit the play button, select the **Behavior Testbed** mission then hit Go!
 
+Open the console (~) and enter the command
+`BadBot::spawn(Bob);`
 
+Bob will be spawned with weapons, but will not do anything very interesting. We can make him wander around by giving him a behavior tree. Enter the following into the console:
+`Bob.setBehavior(wanderTree);`
+And bob will wander around in the level.
