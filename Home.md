@@ -1,8 +1,8 @@
 # BadBehavior
 ## Behavior Tree System for Torque 3D
 
-[Editor](Editor)
-
 [Installation](Installation)
+
+[Editor](Editor)
 
 [Node Types](Node Types)
