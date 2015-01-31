@@ -44,3 +44,11 @@ Bob isn't too smart, but he can do more than just walking around. Enter into the
 And Bob has become a killing machine!
 
 
+### More than AI
+The behavior trees can be used for more than AI. The system is designed to allow for behavior trees to be run on any SimObject. As an example of this, let's try out the botMatchTree. This runs a behavior tree on a ScriptObject and manages a simple gametype.  
+
+Before we start, pull down the console and enter:  
+`setGodMode(1);`  
+This will prevent the bots from targetting you. Then we can start a bot match with 20 bots by entering into the console:
+`botMatch(20);`  
+
