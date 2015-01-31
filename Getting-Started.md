@@ -29,6 +29,10 @@ The next node is a WaitForSignal node, with a signalName of onReachDestination. 
 
 The final node is a RandomWait node. It has waitMinMs set to 0 and waitMaxMs set to 1000. When this node is evaluated, it pauses the bot for a random amount of time between 0 and 1 second.  
 
+
+### Back to bob
+Close the editor by pressing **F9** again.  
+
 The Behavior Testbed mission contains a path which connects each of the orange platforms. We can make bob patrol along this path using an included behavior tree called patrolTree:  
 `Bob.setBehavior(patrolTree);`  
 And Bob just stands there doing nothing, hmm. For this behavior tree to work, it looks for a 'path' field on the bot. Currently Bob doesn't have a path set, so enter into the console  
