@@ -50,7 +50,7 @@ The behavior trees can be used for more than AI. The system is designed to allow
 Before we start, pull down the console and enter:  
 `setGodMode(1);`  
 This will prevent the bots from targetting you.  
-Then we can start a bot match with 20 bots by entering into the console:
+Then we can start a bot match with 20 bots by entering into the console:  
 `botMatch(20);`  
 And a 20 bots will be spawned and begin to fight each other.
 
