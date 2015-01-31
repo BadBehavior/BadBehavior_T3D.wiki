@@ -18,9 +18,14 @@ Entering
 into the console will make him stand around doing nothing again.
 
 ### A look at the behavior tree editor
-To see what the wanderTree looks like, hit **F9** to open the behavior tree editor. You will be greeted with a fairly complicated looking tree called botMatchTree. Ignore that for now, and click on the dropdown box that is located beneath the menu bar and select the wanderTree from the dropdown list.  
-The wanderTree will be displayed in ts own tab. It is a very simple behavior tree that contains three leaf nodes that are executed in a sequence. Left-clicking on any node in the tree view will display its properties in the inspector pane on the right of the screen. Richt-clicking on a node will bring up a context menu for creating and deleting nodes.
+To see what the wanderTree looks like, hit **F9** to open the behavior tree editor. You will be greeted with a fairly complicated looking tree called botMatchTree. Ignore that for now, and click on the dropdown box that is located beneath the menu bar and select the wanderTree from the dropdown list. The wanderTree will be displayed in ts own tab.  
+This is a very simple behavior tree that contains three leaf nodes that are executed in a sequence. Left-clicking on any node in the tree view will display its properties in the inspector pane on the right of the screen. Right-clicking on a node will bring up a context menu for creating and deleting nodes.  
+Take a look at the three leaf nodes.  
+The first one is a ScriptedBehavior with a class called wanderTask. When this node is run, it calls wanderTask::behavior which you can find in the badbot.cs script file. This node makes the bot move to a random position.  
 
+The next node is a WaitForSignal node, with a signalName of onReachDestination. When evaluated, this node waits until the bot has reached its destination.  
+
+The final node is a RandomWait node. It has waitMinMs set to 0 and waitMaxMs set to 1000. When this node is evaluated, it pauses the bot for a random amount of time between 0 and 1 second.
 
 The Behavior Testbed mission contains a path which connects each of the orange platforms. We can make bob patrol along this path using an included behavior tree called patrolTree:  
 `Bob.setBehavior(patrolTree);`  
