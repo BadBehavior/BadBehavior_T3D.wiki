@@ -41,4 +41,6 @@ Then click the OK button.
   - Change the **waitMaxMs** field to **3000** milliseconds  
   - Change the **internalName** field to **Pause**  
 
-
+5. At this point, we can test our simple behavior tree.
+  - Exit the behavior tree editor by hitting `F9`  
+  - Make the Bob use the behavior tree by opening the console and entering `Bob.setBehavior(sayHi);`  
