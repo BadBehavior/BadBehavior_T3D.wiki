@@ -6,7 +6,7 @@ At the end of this tutorial we will have a behavior tree that makes an AIPlayer 
 
 ### Preparation  
 Launch the game, and load up the behavior testbed mission. When the mission has loaded, open the console and spawn a bot called Bob by typing into the console `badbot::spawn(Bob);` then move your player backwards until you can see Bob.  
-Step1_video
+[![Step1 Video](http://img.youtube.com/vi/_xJvdN1g7hY/0.jpg)](http://www.youtube.com/watch?v=_xJvdN1g7hY)
 
 
 ### Create a new behavior tree
