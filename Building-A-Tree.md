@@ -28,17 +28,17 @@ The first thing we will do is make the bot execute a short sequence of tasks. Th
 2. We can use the internalName field of nodes as comments to make the behavior trees easier to understand at a glance.
   - Select the Sequence that we just added, then change the internalName field to **Look around**.
 
-2. We will use a [ScriptEval](ScriptEval) leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at its position.
+3. We will use a [ScriptEval](ScriptEval) leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at its position.
   - Right-click on the **Look around** Sequence node, then choose `Add node -> Leaf -> ScriptEval`
   - Left-click on the behaviorScript field in the inspector pane and type the following code:  
 `%obj.setAimLocation(randomPointOnCircle(%obj.position, 100));`  
 Then click the OK button.  
   - Change the internalName field of the new node to **Look at random point**  
 
-3. We will use a [RandomWait](RandomWait) leaf node to pause for a random amount of time between 1.5 and 3 seconds.  
-  - Right-click on the Sequence node, then choose `Add node -> Leaf -> RandomWait`  
-  - Change the **waitMinMs** field to 1500 milliseconds
-  - Change the **waitMaxMs** field to 3000 milliseconds
-  - Change the internalName field to **Pause**
+4. We will use a [RandomWait](RandomWait) leaf node to pause for a random amount of time between 1.5 and 3 seconds.  
+  - Right-click on the **Look around** Sequence node, then choose `Add node -> Leaf -> RandomWait`  
+  - Change the **waitMinMs** field to **1500** milliseconds  
+  - Change the **waitMaxMs** field to **3000** milliseconds  
+  - Change the **internalName** field to **Pause**  
 
 
