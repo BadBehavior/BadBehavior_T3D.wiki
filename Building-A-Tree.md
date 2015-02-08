@@ -27,6 +27,8 @@ The first thing we will do is make the bot execute a short sequence of tasks. Th
 
 2. We will use a ScriptEval leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at the bots position.
   - Right-click on the Sequence node, then choose `Add node-> Leaf -> ScriptEval`
-  - Left-click on the behaviorScript field in the inspector pane and type the following code:
-```%obj.setAimLocation(randomPointOnCircle(%obj.position, 100));```  
-Then click the OK button.
+  - Left-click on the behaviorScript field in the inspector pane and type the following code:  
+`%obj.setAimLocation(randomPointOnCircle(%obj.position, 100));`  
+Then click the OK button.  
+
+
