@@ -84,7 +84,7 @@ Step4_video
   - Save the tree, exit the behavior tree editor (`F9`) and Bob should now look around 4 times between moving to a new location
 
 2. When Bob stops he instantly turns to face a new direction. We can add a short Wait 
-after the WaitForSignal node to give Bob time to catch his breath after running to the new spot  
+after the WaitForSignal node to give Bob time to catch his breath after reaching the new spot  
   - Open the behavior tree editor (`F9`)  
   - Right-click on the **look then move** Sequence and choose 'Add node -> Leaf -> Wait' from the popup menu  
   - Keep the default **waitMs** field value of 1000  
