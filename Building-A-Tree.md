@@ -44,3 +44,5 @@ Then click the OK button.
 5. At this point, we can test our simple behavior tree.
   - Exit the behavior tree editor by hitting `F9`  
   - Make the Bob use the behavior tree by opening the console and entering `Bob.setBehavior(sayHi);`  
+  - Bob should now turn and face a new direction every few seconds  
+
