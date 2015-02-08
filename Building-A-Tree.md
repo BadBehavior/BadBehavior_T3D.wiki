@@ -2,7 +2,7 @@
 
 This step-by-step tutorial covers the creation of a new behavior tree using the behavior tree editor. The tree that we will develop is simple in concept and illustrates how the BadBehavior system can be used to quickly prototype AI behaviors.  
 
-At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot move to a random position. The bot will then look around by facing a random direction 4 times before moving onto another random position.
+At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot look around by facing a random direction 4 times before moving to a random position.
 
 ### Preparation  
 Launch the game, and load up the behavior testbed mission. When the mission has loaded, open the console and spawn a bot called Bob by typing into the console `badbot::spawn(Bob);` then move your player backwards until you can see Bob.  
@@ -17,7 +17,7 @@ Step1_video
 The new behavior tree will open in its own editor tab page.  
 Step2_video
 
-### Adding Leaves and Branches  
+### Adding some branches and leaves  
 The tree currently consists of a single node, the root node.  
 
 The first thing we will do is make the bot execute a short sequence of tasks. These tasks will make the bot face a random direction then make the bot wait for a short period of time before repeating  
@@ -46,4 +46,27 @@ Then click the OK button.
   - Exit the behavior tree editor by hitting `F9`  
   - Make Bob use the behavior tree by opening the console and entering `Bob.setBehavior(lookAboutTree);`  
   - Bob should now turn and face a new direction every few seconds  
+
+### Growing the tree  
+The next step is to make Bob move to a random position before looking around.  
+
+1. Insert another Sequence node before the **Look around** Sequence  
+  - Right-click on the **Look around** Sequence and choose `Insert node -> Composite -> Sequence` from the popup menu  
+  - Change the internalName field of the new Sequence to **look then move**  
+
+2. We will use a ScriptEval again, this time to move the bot to a random position 10 units from its current position  
+  - Right click on the **look then move** Sequence, and choose `Add node -> Leaf -> ScriptEval` from the popup menu  
+  - Left-click on the behaviorScript field in the inspector pane and type the following code:  
+`%obj.clearAim();  
+%obj.setMoveDestination(randomPointOnCircle(%obj.position, 10));`  
+Then click the OK button.  
+  - Change the internalName field of the new node to **Move to random point**  
+
+3. We will use a [WaitForSignal](WaitForSignal) node to make the behavior tree pause until Bob reaches his new location  
+  - Right click on the **look then move** Sequence, then choose `Add node -> Leaf -> WaitForSignal` from the popup menu  
+  - Left-click the signalName field and enter **onReachDestination**  
+
+4. We will save the tree again and test it. As Bob is running this tree already, when we close the editor Bob will use the updated tree automatically
+  - Save the current tree by selecting `Save Tree` from the `File` menu
+  - Exit the behavior tree editor by hitting `F9`  
 
