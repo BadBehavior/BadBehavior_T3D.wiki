@@ -1,4 +1,4 @@
-## Building a Behavior Tree from Scratch  
+## Getting Started  
 
 This step-by-step tutorial covers the creation of a new behavior tree using the behavior tree editor. The tree that we will develop is simple in concept and illustrates how the BadBehavior system can be used to quickly prototype AI behaviors.  
 
