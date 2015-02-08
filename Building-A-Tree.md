@@ -6,6 +6,7 @@ At the end of this tutorial we will have a behavior tree that makes an AIPlayer 
 
 ### Preparation  
 Launch the game, and load up the behavior testbed mission. When the mission has loaded, open the console and spawn a bot called Bob by typing into the console `badbot::spawn(Bob);` then move your player backwards until you can see Bob.  
+
 [![Step1 Video](http://img.youtube.com/vi/_xJvdN1g7hY/0.jpg)](http://www.youtube.com/watch?v=_xJvdN1g7hY)
 
 
@@ -15,6 +16,7 @@ Launch the game, and load up the behavior testbed mission. When the mission has 
 - In the Create New Tree dialog that pops up, enter **lookAboutTree** as the name for the tree then hit the `Create` button.  
 
 The new behavior tree will open in its own editor tab page.  
+
 [![Step2 Video](http://img.youtube.com/vi/dDv24o3Bk78/0.jpg)](http://www.youtube.com/watch?v=dDv24o3Bk78)
 
 ### Adding some branches and leaves  
@@ -74,6 +76,7 @@ Then click the OK button.
   - Exit the behavior tree editor by hitting `F9`  
 
 Bob now moves to a random position, then looks around, waits and repeats the process.  
+
 [![Step4 Video](http://img.youtube.com/vi/JVdG3HhOzDY/0.jpg)](http://www.youtube.com/watch?v=JVdG3HhOzDY)  
 
 ### Tweaks and fixes  
