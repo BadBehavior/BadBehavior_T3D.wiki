@@ -3,9 +3,9 @@
 
 [Installation](Installation)
 
-[Getting Started](Getting Started)
+[Tutorial 1](Tutorial 1)
 
-[Building a Tree](Building A Tree)
+[Tutorial 2](Tutorial 2)
 
 [Editor](Editor)
 
