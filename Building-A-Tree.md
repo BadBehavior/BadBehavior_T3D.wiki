@@ -82,7 +82,7 @@ Step4_video
   - Right-click on the **look around** Sequence, then choose `Insert node -> Decorator -> Loop` from the popup menu  
   - Select the new Loop node, and change the value of the **numLoops** field to 4  
   - Save the tree, exit the behavior tree editor (`F9`) and Bob should now look around 4 times between moving to a new location  
-Step5_video
+Step5_video  
 
 2. When Bob stops he instantly turns to face a new direction. We can use a [Wait](Wait) node to add a short pause 
 after the WaitForSignal node to give Bob time to catch his breath after reaching the new spot  
@@ -90,4 +90,9 @@ after the WaitForSignal node to give Bob time to catch his breath after reaching
   - Right-click on the **look then move** Sequence and choose `Add node -> Leaf -> Wait` from the popup menu  
   - Keep the default **waitMs** field value of 1000  
   - Save the tree, exit the behavior tree editor, and bob should now pause briefly after running to his new position  
-Step6_video
+Step6_video  
+
+### Moving on  
+Hopefully this short tutorial has given you a feel for the BadBehavior system.  
+Behaviors can be rapidly prototyped from directly within the editor, and any changes made to the behavior trees are applied right away.  
+There are several example trees included with the BadBehavior download. Now that you have an understanding of how things work, take a look at these trees to see some of the more advanced functionality that can be developed. Detailed information of how each node works can be found on the [Node Types](Node Types) page of this wiki.
