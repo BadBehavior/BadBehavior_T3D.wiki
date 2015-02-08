@@ -56,11 +56,11 @@ The next step is to make Bob move to a random position before looking around.
 
 2. We will use a ScriptEval again, this time to move the bot to a random position 10 units from its current position  
   - Right click on the **look then move** Sequence, and choose `Add node -> Leaf -> ScriptEval` from the popup menu  
-  - Left-click on the behaviorScript field in the inspector pane and type the following code:  
+  - Left-click on the behaviorScript field in the inspector pane and type the following code:
 ```
 %obj.clearAim();
 %obj.setMoveDestination(randomPointOnCircle(%obj.position, 10));
-```  
+```
 Then click the OK button.  
   - Change the internalName field of the new node to **Move to random point**  
 
