@@ -15,7 +15,7 @@ Launch the game, and load up the behavior testbed mission. When the mission has 
 ![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newTreeDialog.png)  
 
 The new behavior tree will open in its own editor tab page.  
-![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial/newTree.png)
+![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newTree.png)
 
   
 
