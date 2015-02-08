@@ -22,7 +22,7 @@ The tree currently consists of a single node, the root node.
 
 The first thing we will do is make the bot execute a short sequence of tasks. These tasks will make the bot face a random direction then make the bot wait for a short period of time before repeating  
 
-1. Create the Sequence node as a child of the Root node.  
+1. Create a [Sequence](Sequence) node as a child of the Root node.  
   - Right-click on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.
 
 2. We will use a ScriptEval leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at its position.
