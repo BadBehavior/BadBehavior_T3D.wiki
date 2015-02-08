@@ -20,12 +20,10 @@ Step2_video
 ### Adding Leaves and Branches  
 The tree currently consists of a single node, the root node.  
 
-The first thing we will do is make the bot execute a short sequence of tasks. These tasks will  
-1. Make the bot face a random direction  
-2. Make the bot wait for a short period of time  
+The first thing we will do is make the bot execute a short sequence of tasks. These tasks will make the bot face a random direction then make the bot wait for a short period of time before repeating  
 
-- Add a **Sequence** node by right-clicking on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.
-
+1. First create the Sequence node as a child of the Root node.  
+  - Right-click on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.
 
   
 
