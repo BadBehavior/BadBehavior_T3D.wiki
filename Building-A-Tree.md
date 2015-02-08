@@ -12,6 +12,11 @@ Launch the game, and load up the behavior testbed mission. When the mission has 
 - Launch the behavior tree editor by hitting `F9`.  
 - From the `File` menu select `New Tree...`  
 - In the Create New Tree dialog that pops up, enter **sayHi** as the name for the tree then hit the `Create` button.  
+![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newTreeDialog.png)  
 
+The new behavior tree will open in its own editor tab page.  
+![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial/newTree.png)
+
+  
 
 
