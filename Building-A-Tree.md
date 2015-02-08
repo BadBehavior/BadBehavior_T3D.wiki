@@ -82,6 +82,7 @@ Step4_video
   - Right-click on the **look around** Sequence, then choose `Insert node -> Decorator -> Loop` from the popup menu  
   - Select the new Loop node, and change the value of the **numLoops** field to 4  
   - Save the tree, exit the behavior tree editor (`F9`) and Bob should now look around 4 times between moving to a new location  
+
 Step5_video  
 
 2. When Bob stops he instantly turns to face a new direction. We can use a [Wait](Wait) node to add a short pause 
@@ -90,6 +91,7 @@ after the WaitForSignal node to give Bob time to catch his breath after reaching
   - Right-click on the **look then move** Sequence and choose `Add node -> Leaf -> Wait` from the popup menu  
   - Keep the default **waitMs** field value of 1000  
   - Save the tree, exit the behavior tree editor, and bob should now pause briefly after running to his new position  
+
 Step6_video  
 
 ### Moving on  
