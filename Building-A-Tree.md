@@ -12,10 +12,8 @@ Launch the game, and load up the behavior testbed mission. When the mission has 
 - Launch the behavior tree editor by hitting `F9`.  
 - From the `File` menu select `New Tree...`  
 - In the Create New Tree dialog that pops up, enter **sayHi** as the name for the tree then hit the `Create` button.  
-![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newTreeDialog.png)  
 
 The new behavior tree will open in its own editor tab page.  
-![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newTree.png)  
 
 
 ### Adding Leaves and Branches  
@@ -23,9 +21,7 @@ The tree currently consists of a single node, the root node.
 
 The first thing we will do is make the bot turn to face a random direction.
 
-- Add a **Sequence** node by right-clicking on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.  
-![](https://GitHub.com/BadBehavior/BadBehavior_T3D/wiki/images/tutorial1/newSequence1.png)  
-
+- Add a **Sequence** node by right-clicking on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.
 
 
   
