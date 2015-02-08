@@ -46,8 +46,8 @@ Then click the OK button.
   - Exit the behavior tree editor by hitting `F9`  
   - Make Bob use the behavior tree by opening the console and entering `Bob.setBehavior(lookAboutTree);`  
   - Bob should now turn and face a new direction every few seconds  
+[![Step3 Video](http://img.youtube.com/vi/Xx56jC_KJRU/0.jpg)](http://www.youtube.com/watch?v=Xx56jC_KJRU)
 
-Step3_video  
 
 ### Growing the tree  
 The next step is to make Bob move to a random position before looking around.  
