@@ -80,4 +80,12 @@ Step4_video
 1. You may have noticed by now that Bob isn't looking around 4 times like I promised at the beginning. We can fix this easily by using a [Loop](Loop) decorator to run the **look around** Sequence 4 times before continuing on to the movement leaves.  
   - Open the behavior tree editor (`F9`)  
   - Right-click on the **look around** Sequence, then choose `Insert node -> Decorator -> Loop` from the popup menu  
-  - Select the new Loop node, and change the value of the **numLoops** field to 5  
+  - Select the new Loop node, and change the value of the **numLoops** field to 4  
+  - Save the tree, exit the behavior tree editor (`F9`) and Bob should now look around 4 times between moving to a new location
+
+2. When Bob stops he instantly turns to face a new direction. We can add a short Wait 
+after the WaitForSignal node to give Bob time to catch his breath after running to the new spot  
+  - Open the behavior tree editor (`F9`)  
+  - Right-click on the **look then move** Sequence and choose 'Add node -> Leaf -> Wait' from the popup menu  
+  - Keep the default **waitMs** field value of 1000  
+  - Save the tree, exit the behavior tree editor, and bob should now pause briefly after running to his new position
