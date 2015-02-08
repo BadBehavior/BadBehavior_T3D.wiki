@@ -2,7 +2,7 @@
 
 This step-by-step tutorial covers the creation of a new behavior tree using the behavior tree editor. The tree that we will develop is simple in concept and illustrates how the BadBehavior system can be used to quickly prototype AI behaviors.  
 
-At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot look around by facing a random direction. If the bot faces the player, then the bot will wave.  
+At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot move to a random position. The bot will then look around by facing a random direction 4 times before moving onto another random position.
 
 ### Preparation  
 Launch the game, and load up the behavior testbed mission. When the mission has loaded, open the console and spawn a bot called Bob by typing into the console `badbot::spawn(Bob);` then move your player backwards until you can see Bob.  
@@ -12,7 +12,7 @@ Step1_video
 ### Create a new behavior tree
 - Launch the behavior tree editor by hitting `F9`.  
 - From the `File` menu select `New Tree...`  
-- In the Create New Tree dialog that pops up, enter **sayHi** as the name for the tree then hit the `Create` button.  
+- In the Create New Tree dialog that pops up, enter **lookAboutTree** as the name for the tree then hit the `Create` button.  
 
 The new behavior tree will open in its own editor tab page.  
 Step2_video
