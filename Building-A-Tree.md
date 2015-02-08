@@ -95,4 +95,5 @@ Step6_video
 ### Moving on  
 Hopefully this short tutorial has given you a feel for the BadBehavior system.  
 Behaviors can be rapidly prototyped from directly within the editor, and any changes made to the behavior trees are applied right away.  
+
 There are several example trees included with the BadBehavior download. Now that you have an understanding of how things work, take a look at these trees to see some of the more advanced functionality that can be developed. Detailed information of how each node works can be found on the [Node Types](Node Types) page of this wiki.
