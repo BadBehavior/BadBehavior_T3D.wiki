@@ -47,6 +47,8 @@ Then click the OK button.
   - Make Bob use the behavior tree by opening the console and entering `Bob.setBehavior(lookAboutTree);`  
   - Bob should now turn and face a new direction every few seconds  
 
+Step3_video  
+
 ### Growing the tree  
 The next step is to make Bob move to a random position before looking around.  
 
@@ -70,3 +72,12 @@ Then click the OK button.
   - Save the current tree by selecting `Save Tree` from the `File` menu
   - Exit the behavior tree editor by hitting `F9`  
 
+Bob now moves to a random position, then looks around, waits and repeats the process.  
+Step4_video  
+
+### Tweaks and fixes  
+
+1. You may have noticed by now that Bob isn't looking around 4 times like I promised at the beginning. We can fix this easily by using a [Loop](Loop) decorator to run the **look around** Sequence 4 times before continuing on to the movement leaves.  
+  - Open the behavior tree editor (`F9`)  
+  - Right-click on the **look around** Sequence, then choose `Insert node -> Decorator -> Loop` from the popup menu  
+  - Select the new Loop node, and change the value of the **numLoops** field to 5  
