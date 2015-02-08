@@ -4,7 +4,9 @@ This step-by-step tutorial covers the creation of a new behavior tree using the 
 
 At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot look around by facing a random direction 4 times before moving to a random position.
 
-### Preparation  
+This tutorial assumes that you are using the BadBehavior repository, have created a new project based on the FULL template, and have compiled the exe for your new project.  
+
+### Meet Bob
 Launch the game, and load up the behavior testbed mission. When the mission has loaded, open the console and spawn a bot called Bob by typing into the console `badbot::spawn(Bob);` then move your player backwards until you can see Bob.  
 
 [![Step1 Video](http://img.youtube.com/vi/_xJvdN1g7hY/0.jpg)](http://www.youtube.com/watch?v=_xJvdN1g7hY)
