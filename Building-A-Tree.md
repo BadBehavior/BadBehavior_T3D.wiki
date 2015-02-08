@@ -15,7 +15,7 @@ Launch the game, and load up the behavior testbed mission. When the mission has 
 - In the Create New Tree dialog that pops up, enter **lookAboutTree** as the name for the tree then hit the `Create` button.  
 
 The new behavior tree will open in its own editor tab page.  
-Step2_video
+[![Step2 Video](http://img.youtube.com/vi/dDv24o3Bk78/0.jpg)](http://www.youtube.com/watch?v=dDv24o3Bk78)
 
 ### Adding some branches and leaves  
 The tree currently consists of a single node, the root node.  
