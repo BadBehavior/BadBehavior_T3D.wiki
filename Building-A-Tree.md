@@ -81,7 +81,7 @@ Bob now moves to a random position, then looks around, waits and repeats the pro
 
 ### Tweaks and fixes  
 
-You may have noticed by now that Bob isn't looking around 4 times like I promised at the beginning. We can fix this easily by using a [Loop](Loop) decorator to run the **look around** Sequence 4 times before continuing on to the movement leaves.  
+You may have noticed by now that Bob isn't looking around 4 times like I promised at the beginning. We can fix this easily by using a [Loop](Loop) decorator to run the **look around** Sequence 4 times before continuing on to the movement leafs.  
   - Open the behavior tree editor (`F9`)  
   - Right-click on the **look around** Sequence, then choose `Insert node -> Decorator -> Loop` from the popup menu  
   - Select the new Loop node, and change the value of the **numLoops** field to 4  
