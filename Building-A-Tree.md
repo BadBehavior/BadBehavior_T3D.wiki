@@ -60,7 +60,7 @@ The next step is to make Bob move to a random position before looking around.
   - Right click on the **look then move** Sequence, and choose `Add node -> Leaf -> ScriptEval` from the popup menu  
   - Left-click on the behaviorScript field in the inspector pane and type the following code:  
 `%obj.clearAim();`  
-`%obj.setMoveDestination(randomPointOnCircle(%obj.position, 10));`  
+`%obj.setMoveDestination(randomPointOnCircle(%obj.position, 10), false);`  
 Then click the OK button.  
   - Change the internalName field of the new node to **Move to random point**  
 
