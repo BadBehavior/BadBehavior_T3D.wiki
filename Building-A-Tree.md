@@ -25,10 +25,10 @@ The first thing we will do is make the bot execute a short sequence of tasks. Th
 1. Create the Sequence node as a child of the Root node.  
   - Right-click on the **Root** node, then choose `Add node -> Composite -> Sequence` from the popup menu.
 
-2. We will use a ScriptEval leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at the bots position.
+2. We will use a ScriptEval leaf node to run some TorqueScript. We will use it to make the bot face a random point on a circle of radius 100 centered at its position.
   - Right-click on the Sequence node, then choose `Add node-> Leaf -> ScriptEval`
   - Left-click on the behaviorScript field in the inspector pane and type the following code:  
 `%obj.setAimLocation(randomPointOnCircle(%obj.position, 100));`  
 Then click the OK button.  
 
-
+3. We will use a RandomWait leaf node to pause for a random amount of time between 1.5 and 3 seconds.
