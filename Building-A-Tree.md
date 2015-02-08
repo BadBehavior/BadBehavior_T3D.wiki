@@ -46,6 +46,7 @@ Then click the OK button.
   - Exit the behavior tree editor by hitting `F9`  
   - Make Bob use the behavior tree by opening the console and entering `Bob.setBehavior(lookAboutTree);`  
   - Bob should now turn and face a new direction every few seconds  
+
 [![Step3 Video](http://img.youtube.com/vi/Xx56jC_KJRU/0.jpg)](http://www.youtube.com/watch?v=Xx56jC_KJRU)
 
 
@@ -73,7 +74,7 @@ Then click the OK button.
   - Exit the behavior tree editor by hitting `F9`  
 
 Bob now moves to a random position, then looks around, waits and repeats the process.  
-Step4_video  
+[![Step4 Video](http://img.youtube.com/vi/JVdG3HhOzDY/0.jpg)](http://www.youtube.com/watch?v=JVdG3HhOzDY)  
 
 ### Tweaks and fixes  
 
@@ -83,7 +84,8 @@ You may have noticed by now that Bob isn't looking around 4 times like I promise
   - Select the new Loop node, and change the value of the **numLoops** field to 4  
   - Save the tree, exit the behavior tree editor (`F9`) and Bob should now look around 4 times between moving to a new location  
 
-Step5_video  
+[![Step5 Video](http://img.youtube.com/vi/yCRO4W4uFc8/0.jpg)](http://www.youtube.com/watch?v=yCRO4W4uFc8)  
+  
 
 When Bob stops he instantly turns to face a new direction. We can use a [Wait](Wait) node to add a short pause 
 after the WaitForSignal node to give Bob time to catch his breath after reaching the new spot  
@@ -92,7 +94,7 @@ after the WaitForSignal node to give Bob time to catch his breath after reaching
   - Keep the default **waitMs** field value of 1000  
   - Save the tree, exit the behavior tree editor, and bob should now pause briefly after running to his new position  
 
-Step6_video  
+[![Step6 Video](http://img.youtube.com/vi/ZBRLdtk10jk/0.jpg)](http://www.youtube.com/watch?v=ZBRLdtk10jk)  
 
 ### Moving on  
 Hopefully this short tutorial has given you a feel for the BadBehavior system.  
