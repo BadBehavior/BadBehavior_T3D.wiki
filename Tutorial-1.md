@@ -4,6 +4,7 @@ This step-by-step tutorial covers the creation of a new behavior tree using the 
 
 At the end of this tutorial we will have a behavior tree that makes an AIPlayer bot look around by facing a random direction 4 times before moving to a random position.
 
+### Prerequisites  
 This tutorial assumes that you are using the BadBehavior repository, have created a new project based on the FULL template, and have compiled the exe for your new project.  
 
 ### Meet Bob
