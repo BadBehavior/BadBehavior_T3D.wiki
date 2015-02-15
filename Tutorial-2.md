@@ -23,6 +23,15 @@ If you open up the behavior tree editor and click on the behavior tree drop-down
   - `Bob.setBehavior(PatrolTree);`
 
 
+### Linking Trees Together  
+
+We can use the small behavior trees described above as building blocks for larger, much more complex behavior trees.  
+
+The **BotTree** is an example of this. Each of the [SubTree](SubTree) nodes is a link to another behavior tree, including the PatrolTree and WanderTree that we looked at previously.
+
+**BotTree** defines the behavior for a simple deathmatch brawler, and illustrates the use of three extremely powerful nodes - [Parallel](Parallel), [ActiveSelector](ActiveSelector) and [SubTree](SubTree).
+-  The bot will looks for an enemy, and engage it if found.
+
 ### Back to bob
 Close the editor by pressing **F9** again.  
 
