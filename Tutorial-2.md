@@ -1,33 +1,15 @@
-### Prerequisites
+### Disclaimer
 
-This section assumes that you are using the BadBehavior repository, have created a new project based on the FULL template, and have compiled the exe for your new project.  
+This section isn't really a tutorial.
 
-### Meet Bob
 
-Fire up the engine, hit the play button, select the **Behavior Testbed** mission then hit Go!
+## Building more complex behavior trees  
+If you open up the behavior tree editor and click on the behavior tree drop-down box (beneath the file menu), you will find a small selection of behavior trees that I built while testing the BadBehavior framework.
 
-Open the console (~) and enter the command  
-`BadBot::spawn(Bob);`
+**WanderTree**  
+-  This is very similar to the lookAboutTree that we built in Tutorial1, but instead of using ScriptEval nodes to run TorqueScript commands, this tree uses a [ScriptedBehavior](ScriptedBehavior) node to call the wanderTask behavior which is written in a normal TorqueScipt file.  
+If you open up scripts/server/BadBehavior/BadBot.cs, you will find the wanderTask behavior definition which is used by the **move somewhere** node.
 
-Bob will be spawned with weapons, but will not do anything very interesting. We can make him wander around by giving him a behavior tree. Enter the following into the console  
-`Bob.setBehavior(wanderTree);`  
-And bob will wander around in the level.
-
-Entering  
-`Bob.clearbehavior();`  
-into the console will make him stand around doing nothing again.
-
-### A look at the behavior tree editor
-To see what the wanderTree looks like, hit **F9** to open the behavior tree editor. You will be greeted with a fairly complicated looking tree called botMatchTree. Ignore that for now, and click on the dropdown box that is located beneath the menu bar and select the wanderTree from the dropdown list. The wanderTree will be displayed in ts own tab.  
-
-This is a very simple behavior tree that contains three leaf nodes that are executed in a sequence. Left-clicking on any node in the tree view will display its properties in the inspector pane on the right of the screen. Right-clicking on a node will bring up a context menu for creating and deleting nodes.  
-
-Take a look at the three leaf nodes.  
-The first one is a ScriptedBehavior with a class called wanderTask. When this node is run, it calls wanderTask::behavior which you can find in the badbot.cs script file. This node makes the bot move to a random position.  
-
-The next node is a WaitForSignal node, with a signalName of onReachDestination. When evaluated, this node waits until the bot has reached its destination.  
-
-The final node is a RandomWait node. It has waitMinMs set to 0 and waitMaxMs set to 1000. When this node is evaluated, it pauses the bot for a random amount of time between 0 and 1 second.  
 
 
 ### Back to bob
