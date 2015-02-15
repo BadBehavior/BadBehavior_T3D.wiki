@@ -13,12 +13,11 @@ ScriptedBehavior tasks are composed of up to four parts:
 4. behavior - This is the main behavior function, evaluated each tick.  
   behavior must return a status (SUCCESS / FAILURE / RUNNING).
 
-
-The ScriptEval leaf node runs a snippet of TorqueScript which can be written and edited directly in the behavior tree editor.   
-The variable %obj can be used to reference the object which owns the running tree.  
-The snippet can return a behavior status (SUCCESS, FAILURE or RUNNING), or a boolean (true/false can be used to indicate SUCCESS / FAILURE).  
-If the snippet does not return a value, then a default return status can be specified.
-
 **Parameters:**  
-* behaviorScript - the TorqueScript snippet to run when this node is evaluated.  
-* defaultReturnStatus - the default status to return if the snippet does not return a value.
+* preconditionMode
+  * ONCE - The precondition function is evaluated the first time the behavior is run  
+  * TICK - The precondition function is evaluated every time the behavior is ticked  
+
+**Examples**
+see scripts/server/BadBehavior/BadBot.cs for a selection of ScriptedBehavior task definitions.
+
