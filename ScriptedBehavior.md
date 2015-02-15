@@ -2,7 +2,7 @@
 
 **Description:**  
 The ScriptedBehavior leaf node allows for a structured behavior task to be defined in a script file.  
-ScriptedBehavior tasks are composed of up to four parts:  
+ScriptedBehavior tasks can be composed of up to four parts:  
 
 1. precondition - This function should return a boolean indicating whether or not the behavior should continue. If precondition returns true, the rest of the behavior is evaluated. If precondition returns false, the behavior will abort.  
 
@@ -18,6 +18,6 @@ ScriptedBehavior tasks are composed of up to four parts:
   * ONCE - The precondition function is evaluated the first time the behavior is run  
   * TICK - The precondition function is evaluated every time the behavior is ticked  
 
-**Examples**
+**Examples**  
 see scripts/server/BadBehavior/BadBot.cs for a selection of ScriptedBehavior task definitions.
 
