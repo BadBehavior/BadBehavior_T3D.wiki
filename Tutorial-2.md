@@ -43,5 +43,5 @@ Before we start, pull down the console and enter:
 This will prevent the bots from targetting you.  
 Then we can start a bot match with 20 bots by entering into the console:  
 `botMatch(20);`  
-And a 20 bots will be spawned and begin to fight each other.
+And 20 bots will be spawned and begin to fight each other.
 
