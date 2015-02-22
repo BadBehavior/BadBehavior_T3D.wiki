@@ -4,7 +4,7 @@ This section isn't really a tutorial.
 
 
 ## Building more complex behavior trees  
-If you open up the behavior tree editor and click on the behavior tree drop-down box (beneath the file menu), you will find a small selection of behavior trees that I built while testing the BadBehavior framework.
+If you open up the behavior tree editor and click on the behavior tree drop-down box (beneath the file menu), you will find a small selection of behavior trees that I built while developing the BadBehavior framework.
 
 **WanderTree**  
 -  This is very similar to the lookAboutTree that we built in Tutorial1, but instead of using ScriptEval nodes to run TorqueScript commands, this tree uses a [ScriptedBehavior](ScriptedBehavior) node to call the wanderTask behavior which is written in a normal TorqueScipt file.  
