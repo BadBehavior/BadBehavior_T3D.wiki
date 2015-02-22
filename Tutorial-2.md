@@ -25,25 +25,14 @@ If you open up the behavior tree editor and click on the behavior tree drop-down
 
 ### Linking Trees Together  
 
-We can use the small behavior trees described above as building blocks for larger, much more complex behavior trees.  
+A powerful feature of the BadBehavior system is the ability to assemble large, complex behavior trees from smaller trees.  
 
 The **BotTree** is an example of this. Each of the [SubTree](SubTree) nodes is a link to another behavior tree, including the PatrolTree and WanderTree that we looked at previously.
 
 **BotTree** defines the behavior for a simple deathmatch brawler, and illustrates the use of three extremely powerful nodes - [Parallel](Parallel), [ActiveSelector](ActiveSelector) and [SubTree](SubTree).
--  The bot will looks for an enemy, and engage it if found.
 
-### Back to bob
-Close the editor by pressing **F9** again.  
-
-The Behavior Testbed mission contains a path which connects each of the orange platforms. We can make bob patrol along this path using an included behavior tree called patrolTree:  
-`Bob.setBehavior(patrolTree);`  
-And Bob just stands there doing nothing, hmm. For this behavior tree to work, it looks for a 'path' field on the bot. Currently Bob doesn't have a path set, so enter into the console  
-`Bob.path = PatrolPath;`  
-And off he goes!  
-
-Bob isn't too smart, but he can do more than just walking around. Enter into the console  
-`Bob.setBehavior(botTree);`  
-And Bob has become a killing machine!
+To see it in action:  
+`Bob.setbehavior(BotTree);`  
 
 
 ### More than AI
